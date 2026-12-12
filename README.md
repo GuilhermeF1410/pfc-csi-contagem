@@ -55,4 +55,3 @@ Ao final de cada sessão, a pasta `resultados/<data>_<NOME_SESSAO>/` contém:
 ## Observações
 
 - Alterações em `processamento.py` exigem novo treinamento, pois o `modelo.pt` é válido apenas para os parâmetros com os quais foi treinado.
-- O firmware é baseado no código do TCC da Andressa, adaptado para um transmissor e dois receptores.
